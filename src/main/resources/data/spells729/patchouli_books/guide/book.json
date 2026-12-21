@@ -1,0 +1,12 @@
+{
+  "name": "patchouli.spells729.guide.name",
+  "landing_text": "patchouli.spells729.guide.landing",
+  "book_texture": "patchouli:textures/gui/book_purple.png",
+  "model": "patchouli:book_purple",
+  "version": "1.0.0",
+  "creative_tab": "spells729:main",
+  "use_resource_pack": true,
+  "show_progress": true,
+  "text_overflow_mode": "resize",
+  "index_icon": "spells729:blank_template"
+}
