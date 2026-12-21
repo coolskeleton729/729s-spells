@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "spells729:block/spell_assembly_table_front",
+    "down": "spells729:block/spell_assembly_table_bottom",
+    "up": "spells729:block/spell_assembly_table_top",
+    "north": "spells729:block/spell_assembly_table_front",
+    "south": "spells729:block/spell_assembly_table_front",
+    "east": "spells729:block/spell_assembly_table_side",
+    "west": "spells729:block/spell_assembly_table_side"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "spells729:item/spell_fireball"
+  },
+  "elements": [],
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "spells729:item/spell_arrow"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "spells729:item/spell_explosion"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "spells729:item/spell_potion"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "spells729:item/spell_blizzard"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "spells729:item/spell_barrier"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "spells729:item/spell_heal"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "spells729:item/spell_lightning"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "spells729:item/spell_flight"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "spells729:item/spell_levitation"
+    }
+  ]
+}
