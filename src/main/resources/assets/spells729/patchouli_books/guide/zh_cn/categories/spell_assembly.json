@@ -1,0 +1,6 @@
+{
+  "name": "法术的装配",
+  "description": "在法术装配台组合核心与部件，再装到见习法杖上施放。",
+  "icon": "spells729:spell_assembly_table",
+  "sortnum": 1
+}

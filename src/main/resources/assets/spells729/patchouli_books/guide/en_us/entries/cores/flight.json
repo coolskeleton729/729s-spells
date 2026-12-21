@@ -1,0 +1,20 @@
+{
+  "name": "Spell Core: Flight",
+  "icon": "spells729:attack_module_flight",
+  "category": "spells729:spell_cores",
+  "sortnum": 8,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Spell Core: Flight",
+      "item": "spells729:attack_module_flight",
+      "text": "Spell attribute: Wind.$(br)Required parts: Strength (SE) (1 part).$(br2)Result: the complete spell Flight."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Casting effect (current implementation)",
+      "text": "Affects only the caster (the player): grants creative flight (Allow Flying: double-jump and hover) for Strength x 30 seconds, then restores the previous flight permission; recasting refreshes the duration.$(br2)This core is in the Spell Table draw pool: Wind probability is split evenly between Flight and Levitation. You can also get the core from the Creative tab and assemble it."
+    }
+  ]
+}

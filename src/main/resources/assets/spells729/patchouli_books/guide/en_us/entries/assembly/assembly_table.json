@@ -1,0 +1,35 @@
+{
+  "name": "The Assembly Table: Core and Parts",
+  "icon": "spells729:spell_assembly_table",
+  "category": "spells729:spell_assembly",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Spell Assembly Table",
+      "item": "spells729:spell_assembly_table",
+      "text": "Right-click to open the Spell Assembly Table. The empty state has only a center slot. Insert a spell core there and the required part slots unfold.$(br2)Each part slot accepts only its matching part category, one item per slot."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Slots for the ten cores",
+      "text": "Fireball: 4 parts - Cast Position, Launch Direction, Count, Pattern.$(br)Arrow: 5 parts - the same four plus Initial Speed at the upper-right diagonal.$(br)Explosion, Blizzard, Barrier: 2 parts - Cast Position (N), Strength (W).$(br)Potion: 3 parts - Entity (N), Strength (SE), Potion Bottle (SW).$(br)Heal, Levitation: 2 parts - Entity (N), Strength (SE).$(br)Flight: 1 part - Strength (SE) (affects only the caster; no Entity slot).$(br)Lightning: 1 part - Cast Position (N).$(br2)Other positions are fixed: east Launch Direction, south Count, west Pattern, and northeast (for Arrow) Initial Speed."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Potion core and bottle",
+      "text": "The bottle slot accepts only vanilla potion items that carry at least one actual potion effect (regular, splash, or lingering). Water bottles, awkward potions, and other effect-less items cannot be placed.$(br2)Assembling consumes the potion bottle and locks in its effects, returning 1 empty vanilla glass bottle (to your inventory, or dropped at your feet if the inventory is full)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Take out to assemble",
+      "text": "When every required part is present, take the core out of the center slot (left-click or Shift-click). The core and all parts are consumed, the selected choices are fixed as parameters, and you receive one complete spell.$(br2)You cannot take the core while parts are missing; remove the surrounding parts first. If your inventory is full on Shift-click, the spell drops at your feet."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Notes",
+      "text": "Breaking the table drops all items in its slots separately; it does not assemble automatically.$(br2)Each parameter slot takes one part, and parameters are locked at the moment of assembly. To change the configuration, assemble a new spell. See the compendium for details."
+    }
+  ]
+}

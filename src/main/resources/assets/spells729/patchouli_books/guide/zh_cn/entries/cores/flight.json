@@ -1,0 +1,20 @@
+{
+  "name": "法术核心：飞行",
+  "icon": "spells729:attack_module_flight",
+  "category": "spells729:spell_cores",
+  "sortnum": 8,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "法术核心：飞行",
+      "item": "spells729:attack_module_flight",
+      "text": "法术属性：风。$(br)所需部件：强度（SE）（1 件）。$(br2)装配后得到完整法术『飞行』。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "施放效果（当前实现）",
+      "text": "只对施法者本人（玩家）生效：授予 强度×30 秒的创造模式飞行（允许双击跳跃与自由悬浮），到期后恢复原来的飞行权限；重复施放会刷新持续时间。$(br2)该核心已进入法术台抽取池：风属性的概率由飞行与漂浮平分；也可在创造模式页签取得核心后装配。"
+    }
+  ]
+}

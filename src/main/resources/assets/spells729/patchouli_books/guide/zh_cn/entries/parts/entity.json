@@ -1,0 +1,26 @@
+{
+  "name": "实体部件",
+  "icon": "spells729:spell_module_entity",
+  "category": "spells729:spell_parts",
+  "sortnum": 6,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "实体部件：施法者",
+      "item": "spells729:spell_module_entity#1{PartId:\"spells729:entity/caster\",Schema:1}",
+      "text": "对应药水、治疗、漂浮核心展开的正上 N 槽，指定法术的受作用者。$(br2)施法者（默认）：目标就是施法者本人。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "实体部件：离施法者最近的实体",
+      "item": "spells729:spell_module_entity#1{PartId:\"spells729:entity/nearest_entity\",Schema:1}",
+      "text": "以施法者为中心最远 32 格内最近的存活、非旁观者实体；排除施法者本人，不做视线检测。$(br2)找不到有效目标时法术不生效，并提示『没有有效目标』。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "获取与属性",
+      "text": "实体部件是正式法术部件，会从法术台抽取池产出；目前共有「施法者」「离施法者最近的实体」两个变体，共用同一图标。$(br2)属于法术部件，因此没有法术属性。"
+    }
+  ]
+}

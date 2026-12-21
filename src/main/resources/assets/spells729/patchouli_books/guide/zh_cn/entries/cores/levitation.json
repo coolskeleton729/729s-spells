@@ -1,0 +1,20 @@
+{
+  "name": "法术核心：漂浮",
+  "icon": "spells729:attack_module_levitation",
+  "category": "spells729:spell_cores",
+  "sortnum": 9,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "法术核心：漂浮",
+      "item": "spells729:attack_module_levitation",
+      "text": "法术属性：风。$(br)所需部件：实体（N）、强度（SE）（2 件）。$(br2)装配后得到完整法术『漂浮』。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "施放效果（当前实现）",
+      "text": "对实体部件指定的目标施加原版漂浮效果：持续 强度×5 秒，等级 = 强度（强度 1 级 = 漂浮 I，4 级 = 漂浮 IV）。$(br2)该核心已进入法术台抽取池：风属性的概率由飞行与漂浮平分；也可在创造模式页签取得核心后装配。"
+    }
+  ]
+}

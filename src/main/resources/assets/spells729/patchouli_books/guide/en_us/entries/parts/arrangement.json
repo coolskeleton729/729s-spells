@@ -1,0 +1,33 @@
+{
+  "name": "Pattern Part",
+  "icon": "spells729:spell_module_arrangement",
+  "category": "spells729:spell_parts",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Pattern Part: Parallel",
+      "item": "spells729:spell_module_arrangement#1{PartId:\"spells729:arrangement/parallel\",Schema:1}",
+      "text": "Fits the west (W) slot. Used only by Fireball and Arrow.$(br2)Parallel (default): all projectiles share the same direction and are centered on a horizontal axis perpendicular to the aim, spaced 1.25 blocks apart. With Count 1, one projectile flies straight along the full aim direction."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Pattern Part: Fan",
+      "item": "spells729:spell_module_arrangement#1{PartId:\"spells729:arrangement/fan\",Schema:1}",
+      "text": "Directions spread evenly around the world's vertical axis in 15-degree steps, centered symmetrically on the aim. When aiming almost straight up or down, the fan spreads around the X axis instead. With Count 1, one projectile flies along the aim direction."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Pattern Part: Ring",
+      "item": "spells729:spell_module_arrangement#1{PartId:\"spells729:arrangement/ring\",Schema:1}",
+      "text": "All projectiles lie in one horizontal plane, centered on the cast position origin, with 360/N degrees between neighbors. The first projectile follows the horizontal projection of the Launch Direction (pitch ignored). With Count 1, one projectile is still launched along that horizontal direction."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Pattern Part: Circle",
+      "item": "spells729:spell_module_arrangement#1{PartId:\"spells729:arrangement/circle\",Schema:1}",
+      "text": "Out of N projectiles, one flies straight along the aim at the center, while the other N-1 orbit the aim axis at 12 degrees of tilt with even angular spacing.$(br2)With Count 1 there is only the center projectile; with Count 2 there is the center one plus one orbiting projectile."
+    }
+  ]
+}

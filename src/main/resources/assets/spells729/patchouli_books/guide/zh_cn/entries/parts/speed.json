@@ -1,0 +1,21 @@
+{
+  "name": "初速部件",
+  "icon": "spells729:spell_module_initial_velocity",
+  "category": "spells729:spell_parts",
+  "sortnum": 4,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "初速部件：一级速度",
+      "item": "spells729:spell_module_initial_velocity#1{PartId:\"spells729:speed/level_one\",Schema:1}",
+      "text": "仅箭使用：放入法术核心：箭展开的右上 NE 初速槽。$(br2)一级速度（默认）：箭的初速约为 1.9 格/tick，等于当前火球的稳态巡航速度。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "初速部件：二级速度",
+      "item": "spells729:spell_module_initial_velocity#1{PartId:\"spells729:speed/level_two\",Schema:1}",
+      "text": "箭的初速约为 3.8 格/tick，是一级速度的 2 倍。$(br2)初速越高，同方向发射的箭飞得越快。只有箭使用初速部件。"
+    }
+  ]
+}

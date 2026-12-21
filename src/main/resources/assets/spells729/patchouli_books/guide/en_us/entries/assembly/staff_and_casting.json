@@ -1,0 +1,40 @@
+{
+  "name": "Installing on a Staff and Casting",
+  "icon": "spells729:apprentice_staff",
+  "category": "spells729:spell_assembly",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Apprentice Staff",
+      "item": "spells729:apprentice_staff",
+      "text": "Only the Apprentice Staff exists in the current version. Right-clicking an empty one shows 'This staff has no spell installed.'$(br2)Place a complete spell and an empty Apprentice Staff anywhere in a crafting grid (shapeless recipe). Both are consumed and you receive a staff with that spell installed."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Installation rules",
+      "text": "A staff holds one complete spell at a time. All parameters are copied onto the staff when installed.$(br2)A staff that already has a spell cannot be used to overwrite it, and there is currently no way to remove or switch spells. The Apprentice Staff is a placeholder carrier; the final staff system is for a later version."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Casting",
+      "text": "Right-click while holding a staff with a spell installed:$(br)$(li)Fireball: launches spell fireballs.$(li)Arrow: launches spell arrows; Initial Speed sets their speed.$(li)Explosion: detonates directly at the cast position.$(li)Potion: applies the bottle's effects to the entity chosen by the Entity part, enhanced by Strength; instant effects resolve immediately on cast.$(li)Blizzard: creates a persistent blizzard area centered on Cast Position for Strength x 5 seconds; every 0.5 seconds it deals 0.5+0.5xStrength freezing damage to enemies other than the caster and sets their vanilla frozen ticks to 140 to slow them.$(li)Barrier: creates a temporary coarse-dirt wall at Cast Position for Strength x 3 seconds.$(li)Heal: restores Strength x 4 health to the target entity.$(li)Lightning: summons vanilla lightning at Cast Position.$(li)Flight: grants the caster creative flight for Strength x 30 seconds.$(li)Levitation: makes the target entity levitate for Strength x 5 seconds at level = Strength.$(br2)Casting has a 10-tick cooldown and consumes no items, experience, or mana."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Potion resolution",
+      "text": "The Entity part chooses the target: Caster (default), or Nearest Entity to Caster (up to 32 blocks, excluding the caster, no line-of-sight check). If no valid target exists, the spell has no effect and shows 'No valid target'.$(br2)Non-instant effects: final level = original level + Strength level - 1, final duration = original duration x (0.9 + 0.1 x Strength level), rounded up. Instant effects: final level = original level + Strength level. Original values come from the potion bottle as written on it, capped at vanilla limits."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Current details of new spells",
+      "text": "Blizzard: area is X x Y x Z = (3+2S) x (3+2S) x (1+2S); the area lasts Strength x 5 seconds (5/10/15/20 s), and every 0.5 seconds deals 0.5+0.5xStrength freezing damage (by level: 1/1.5/2/2.5) to living non-spectator entities other than the caster, while keeping their vanilla frozen ticks set to 140 to slow them.$(br)Barrier: places a 3 wide x 3 high x 1 thick temporary coarse-dirt wall (vanilla coarse dirt texture) at Cast Position, only in air and never replacing existing terrain; breaking it by any means drops nothing, and it lasts Strength x 3 seconds.$(br)Flight: affects only the caster (the player); the Assembly Table needs only the Strength (SE) slot, and it is no longer an entity-target spell. Levitation uses the vanilla effect.$(br2)These values and slots describe the current build."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Safety notes",
+      "text": "Fireballs and Explosions can break blocks, start fires, or hurt the caster; Explosion always damages the caster by default. Multiple projectiles increase the risk, so test in a flat area in Creative mode first.$(br2)Projectiles from the same cast do not hit each other. If the world is saved and reloaded mid-flight, they return as vanilla entities."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Spell Core: Explosion",
+  "icon": "spells729:attack_module_explosion",
+  "category": "spells729:spell_cores",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Spell Core: Explosion",
+      "item": "spells729:attack_module_explosion",
+      "text": "Spell attribute: Fire.$(br)Required parts: Cast Position, Strength (2 parts).$(br2)Result: the complete spell Explosion."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Casting effect",
+      "text": "Directly detonates a vanilla explosion at the position resolved by Cast Position. It breaks blocks, hurts entities, and hurts the caster by default; block destruction follows vanilla rules such as mobGriefing.$(br2)Unlike Fireball, Explosion is a direct detonation: it needs no impact and its power is adjustable."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Strength and power",
+      "text": "Explosion power = 2 x Strength level. Strength parts currently have levels 1-4: Level 1 = 2, Level 2 = 4, Level 3 = 6, Level 4 = 8.$(br2)Higher Strength means more destruction and more self-damage risk. Safe Explosion is not implemented yet."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Tips",
+      "text": "Cast Position chooses the blast point: by default it is the caster's eyes (a point-blank self-explosion). You can also choose Pointed Block Position or Nearest Entity Position.$(br2)These values are provisional test values."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Spell Core: Lightning",
+  "icon": "spells729:attack_module_lightning",
+  "category": "spells729:spell_cores",
+  "sortnum": 7,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Spell Core: Lightning",
+      "item": "spells729:attack_module_lightning",
+      "text": "Spell attribute: Lightning.$(br)Required parts: Cast Position (N) (1 part).$(br2)Result: the complete spell Lightning."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Casting effect (current implementation)",
+      "text": "Summons one vanilla lightning bolt at the position resolved by the Cast Position part; damage, fire, and other behavior follow vanilla lightning.$(br2)This core is in the Spell Table draw pool: Lightning environments map to Lightning. You can also get the core from the Creative tab and assemble it."
+    }
+  ]
+}

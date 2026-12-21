@@ -1,0 +1,30 @@
+{
+  "name": "法术核心：爆炸",
+  "icon": "spells729:attack_module_explosion",
+  "category": "spells729:spell_cores",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "法术核心：爆炸",
+      "item": "spells729:attack_module_explosion",
+      "text": "法术属性：火。$(br)所需部件：施法位置、强度（2 件）。$(br2)装配后得到完整法术『爆炸』。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "施放效果",
+      "text": "在施法位置解析出的坐标直接引爆一次原版爆炸。它会破坏方块、伤害实体，也默认会伤到施法者；是否破坏方块受 mobGriefing 等原版规则影响。$(br2)与火球的区别：爆炸是定点引爆，不必撞到目标，强度可调。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "强度与威力",
+      "text": "爆炸威力 = 2 × 强度等级。当前强度部件有 1-4 级：1 级 = 2，2 级 = 4，3 级 = 6，4 级 = 8。$(br2)强度越高，破坏与自伤风险越大。安全爆炸尚未实现。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "小提示",
+      "text": "用施法位置部件决定炸点：默认是施法者眼部（贴脸自炸）；也可选指针指向方块位置或离玩家最近实体位置。$(br2)数值为暂定测试值，待后续平衡确认。"
+    }
+  ]
+}

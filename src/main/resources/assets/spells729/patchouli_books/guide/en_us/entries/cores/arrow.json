@@ -1,0 +1,30 @@
+{
+  "name": "Spell Core: Arrow",
+  "icon": "spells729:attack_module_arrow",
+  "category": "spells729:spell_cores",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Spell Core: Arrow",
+      "item": "spells729:attack_module_arrow",
+      "text": "Spell attribute: Physical.$(br)Required parts: Cast Position, Launch Direction, Count, Pattern, Initial Speed (5 parts).$(br2)Result: the complete spell Arrow."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Casting effect",
+      "text": "Each launch vector creates one spell arrow (a vanilla Arrow subclass): base damage 2, with no critical hits, enchantments, explosion, or fire. It sticks into blocks and vanishes after about 4 seconds.$(br2)Initial Speed sets its launch speed with zero inaccuracy."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Speed and volleys",
+      "text": "Level 1 Speed is about 1.9 blocks/tick, equal to a fireball's steady cruise speed; Level 2 Speed is about 3.8 blocks/tick.$(br2)Combined with Count 3, 5, 7, or 9 and different patterns, it can produce volleys, fans, or rain in several directions."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Tips",
+      "text": "Arrows from the same cast do not hit each other. Arrow spells have no explosion or fire; they are suited to precise shots or multi-shot pressure.$(br2)Values and effects are test values for the current version."
+    }
+  ]
+}

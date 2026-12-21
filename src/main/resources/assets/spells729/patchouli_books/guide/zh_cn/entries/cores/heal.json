@@ -1,0 +1,20 @@
+{
+  "name": "法术核心：治疗",
+  "icon": "spells729:attack_module_heal",
+  "category": "spells729:spell_cores",
+  "sortnum": 6,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "法术核心：治疗",
+      "item": "spells729:attack_module_heal",
+      "text": "法术属性：自然。$(br)所需部件：实体（N）、强度（SE）（2 件）。$(br2)装配后得到完整法术『治疗』。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "施放效果（当前实现）",
+      "text": "为实体部件指定的目标恢复 强度×4 点生命值（1 级 4 点、2 级 8 点、3 级 12 点、4 级 16 点）。实体可选施法者或离施法者最近的实体；找不到有效目标时提示『没有有效目标』。$(br2)该核心已进入法术台抽取池：自然属性环境对应治疗；也可在创造模式页签取得核心后装配。"
+    }
+  ]
+}

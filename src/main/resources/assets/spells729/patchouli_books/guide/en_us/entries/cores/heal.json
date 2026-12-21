@@ -1,0 +1,20 @@
+{
+  "name": "Spell Core: Heal",
+  "icon": "spells729:attack_module_heal",
+  "category": "spells729:spell_cores",
+  "sortnum": 6,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Spell Core: Heal",
+      "item": "spells729:attack_module_heal",
+      "text": "Spell attribute: Nature.$(br)Required parts: Entity (N), Strength (SE) (2 parts).$(br2)Result: the complete spell Heal."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Casting effect (current implementation)",
+      "text": "Restores Strength x 4 health to the target chosen by the Entity part (Level 1: 4, Level 2: 8, Level 3: 12, Level 4: 16). The target can be the caster or the nearest entity to the caster; if no valid target exists, it shows 'No valid target'.$(br2)This core is in the Spell Table draw pool: Nature environments map to Heal. You can also get the core from the Creative tab and assemble it."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "数量部件",
+  "icon": "spells729:spell_module_count",
+  "category": "spells729:spell_parts",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "数量部件：1个",
+      "item": "spells729:spell_module_count#1{PartId:\"spells729:count/one\",Schema:1}",
+      "text": "对应正下 S 槽，仅火球与箭使用。$(br2)1个（默认）：生成 1 个发射物。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "数量部件：3个",
+      "item": "spells729:spell_module_count#1{PartId:\"spells729:count/three\",Schema:1}",
+      "text": "每次施放生成 3 个发射物，具体位置与方向由排布方式决定。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "数量部件：5个",
+      "item": "spells729:spell_module_count#1{PartId:\"spells729:count/five\",Schema:1}",
+      "text": "每次施放生成 5 个发射物，具体位置与方向由排布方式决定。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "数量部件：7个",
+      "item": "spells729:spell_module_count#1{PartId:\"spells729:count/seven\",Schema:1}",
+      "text": "每次施放生成 7 个发射物，具体位置与方向由排布方式决定。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "数量部件：9个",
+      "item": "spells729:spell_module_count#1{PartId:\"spells729:count/nine\",Schema:1}",
+      "text": "每次施放生成 9 个发射物，具体位置与方向由排布方式决定。$(br2)数量越多，覆盖面越大，破坏方块与误伤的风险也越高。"
+    }
+  ]
+}

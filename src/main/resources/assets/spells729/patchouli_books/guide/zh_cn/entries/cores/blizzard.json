@@ -1,0 +1,20 @@
+{
+  "name": "法术核心：暴风雪",
+  "icon": "spells729:attack_module_blizzard",
+  "category": "spells729:spell_cores",
+  "sortnum": 4,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "法术核心：暴风雪",
+      "item": "spells729:attack_module_blizzard",
+      "text": "法术属性：冰。$(br)所需部件：施法位置（N）、强度（W）（2 件）。$(br2)装配后得到完整法术『暴风雪』。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "施放效果（当前实现）",
+      "text": "以施法位置为中心，范围按 X×Y×Z =（3+强度×2）×（3+强度×2）×（1+强度×2）；区域持续 强度×5 秒（5/10/15/20 秒），每 0.5 秒对范围内除施法者外的存活非旁观者实体造成 0.5+0.5×强度 点冰冻伤害（1–4 级：1/1.5/2/2.5），并持续把原版冰冻时间设为 140，使其处于冰冻减速状态。$(br2)该核心已进入法术台抽取池：冰属性环境对应暴风雪；也可在创造模式页签取得核心后装配。"
+    }
+  ]
+}

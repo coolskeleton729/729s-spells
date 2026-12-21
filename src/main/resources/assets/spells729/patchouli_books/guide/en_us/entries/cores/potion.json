@@ -1,0 +1,30 @@
+{
+  "name": "Spell Core: Potion",
+  "icon": "spells729:attack_module_potion",
+  "category": "spells729:spell_cores",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Spell Core: Potion",
+      "item": "spells729:attack_module_potion",
+      "text": "Spell attribute: Water.$(br)Required parts: Entity, Strength, Potion Bottle (3 parts in a ring: north N is Entity, lower-right SE is Strength, lower-left SW is the potion bottle).$(br2)Result: the complete spell Potion."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Casting effect",
+      "text": "Applies the effects recorded from the potion bottle to the target selected by the Entity part. The target can be the caster, or the nearest entity to the caster (up to 32 blocks, excluding the caster, no line-of-sight check); if none exists, the spell does nothing and shows 'No valid target'.$(br2)Regular, splash, and lingering potions are all accepted as long as they carry actual effects; water bottles, awkward potions, and other effect-less items are rejected. Assembly consumes the bottle and returns 1 empty bottle."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Strength formula",
+      "text": "Non-instant effects: final level = original level + Strength level - 1; final duration = original duration x (0.9 + 0.1 x Strength level), rounded up.$(br2)Instant effects: final level = original level + Strength level, resolved immediately on cast (no lingering effect is added).$(br2)Original level and duration are read from the potion bottle as written; exceeding vanilla limits is capped."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Tips",
+      "text": "Strength level 1 leaves non-instant effects unchanged (+0 level, x1.0 duration), but raises instant effects by 1 level.$(br2)Quality, rarity, and final balance are still open; the values on this page describe the current implementation."
+    }
+  ]
+}

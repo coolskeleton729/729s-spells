@@ -1,0 +1,39 @@
+{
+  "name": "Count Part",
+  "icon": "spells729:spell_module_count",
+  "category": "spells729:spell_parts",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Count Part: 1",
+      "item": "spells729:spell_module_count#1{PartId:\"spells729:count/one\",Schema:1}",
+      "text": "Fits the south (S) slot. Used only by Fireball and Arrow.$(br2)1 (default): creates one projectile."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Count Part: 3",
+      "item": "spells729:spell_module_count#1{PartId:\"spells729:count/three\",Schema:1}",
+      "text": "Creates 3 projectiles per cast. Their positions and directions are determined by the Pattern part."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Count Part: 5",
+      "item": "spells729:spell_module_count#1{PartId:\"spells729:count/five\",Schema:1}",
+      "text": "Creates 5 projectiles per cast. Their positions and directions are determined by the Pattern part."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Count Part: 7",
+      "item": "spells729:spell_module_count#1{PartId:\"spells729:count/seven\",Schema:1}",
+      "text": "Creates 7 projectiles per cast. Their positions and directions are determined by the Pattern part."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Count Part: 9",
+      "item": "spells729:spell_module_count#1{PartId:\"spells729:count/nine\",Schema:1}",
+      "text": "Creates 9 projectiles per cast. Their positions and directions are determined by the Pattern part.$(br2)More projectiles cover more area but also increase the risk of block damage and friendly fire."
+    }
+  ]
+}

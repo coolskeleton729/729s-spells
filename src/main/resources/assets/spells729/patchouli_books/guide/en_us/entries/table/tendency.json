@@ -1,0 +1,39 @@
+{
+  "name": "Spell Table: Tendency in Detail",
+  "icon": "minecraft:crafting_table",
+  "category": "spells729:table_usage",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "What is Tendency?",
+      "text": "Spell Table: Tendency is a value influenced by nearby blocks. It decides whether this draw leans toward spell cores or toward spell parts.$(br2)Calculation: start at the default 2 and add the contributions of all counted blocks in the 5x5x3 area around the table. Every matching block counts, so duplicates stack."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Which blocks change Tendency?",
+      "text": "Provisional contributions in the current build:$(br)$(li)Crafting Table +1$(br)$(li)Block of Emerald +2$(br)$(li)Block of Gold -2$(br)$(li)Smithing Table -1$(br2)Examples: nothing nearby gives 2; one Block of Gold gives 2 - 2 = 0; one Crafting Table gives 2 + 1 = 3."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Positive, negative, zero",
+      "text": "Tendency greater than 0: leans toward spell cores.$(br)Tendency less than 0: leans toward spell parts.$(br)Tendency equal to 0: the final rule is open; the current 0.1.0 prototype treats 0 as spell parts.$(br2)The default is 2, so with no relevant blocks the table leans toward cores."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Does the magnitude change the chance?",
+      "text": "The current 0.1.0 prototype checks only the sign, not the absolute value: Tendency 2 and Tendency 10 have the same effect and both enter the core pool. A negative value only selects the part pool; being more negative does not change the chances.$(br2)This is provisional; the final weight formula is still open."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "After entering the core pool",
+      "text": "With positive Tendency, a spell attribute is chosen using the probabilities from Attribute Influence: Fire is split evenly between Fireball and Explosion; Physical leads to Arrow; Water leads to Potion; Ice leads to Blizzard; Earth leads to Barrier; Nature leads to Heal; Lightning leads to Lightning; Wind is split evenly between Flight and Levitation.$(br2)If all attribute values are 0, the current prototype still produces a spell core: all ten spell cores are drawn with equal chance."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "After entering the part pool",
+      "text": "When Tendency is 0 or less, only the 22 spell part variants are drawn. In the current prototype all 22 are equally likely.$(br2)The three offers are drawn without replacement; when the pool runs out it is refilled, so duplicates appear when fewer than three candidates are available."
+    }
+  ]
+}

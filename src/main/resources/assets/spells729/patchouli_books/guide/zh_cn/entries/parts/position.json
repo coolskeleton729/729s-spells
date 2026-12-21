@@ -1,0 +1,27 @@
+{
+  "name": "施法位置部件",
+  "icon": "spells729:spell_module_launch_position",
+  "category": "spells729:spell_parts",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "施法位置部件：施法者",
+      "item": "spells729:spell_module_launch_position#1{PartId:\"spells729:position/caster\",Schema:1}",
+      "text": "对应正上 N 槽，决定法术的起点或落点，火球、箭、爆炸、暴风雪、障碍、闪电都会使用。$(br2)施法者（默认）：以施法者眼部为位置。其他取值找不到目标或未命中时，也会回退到这里。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "施法位置部件：指针指向方块位置",
+      "item": "spells729:spell_module_launch_position#1{PartId:\"spells729:position/pointer_block\",Schema:1}",
+      "text": "从施法者眼部沿主视角方向进行最多 32 格的方块射线，取命中方块的中心。未命中或超出距离时回退为施法者眼部。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "施法位置部件：离玩家最近实体位置",
+      "item": "spells729:spell_module_launch_position#1{PartId:\"spells729:position/nearest_entity\",Schema:1}",
+      "text": "取施法者周围 32 格内最近的存活非旁观者实体（不含施法者）的眼部位置；找不到时回退为施法者眼部。"
+    }
+  ]
+}

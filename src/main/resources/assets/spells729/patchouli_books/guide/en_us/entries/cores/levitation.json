@@ -1,0 +1,20 @@
+{
+  "name": "Spell Core: Levitation",
+  "icon": "spells729:attack_module_levitation",
+  "category": "spells729:spell_cores",
+  "sortnum": 9,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Spell Core: Levitation",
+      "item": "spells729:attack_module_levitation",
+      "text": "Spell attribute: Wind.$(br)Required parts: Entity (N), Strength (SE) (2 parts).$(br2)Result: the complete spell Levitation."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Casting effect (current implementation)",
+      "text": "Applies the vanilla Levitation effect to the target chosen by the Entity part: lasts Strength x 5 seconds at level = Strength (Level 1 = Levitation I, Level 4 = Levitation IV).$(br2)This core is in the Spell Table draw pool: Wind probability is split evenly between Flight and Levitation. You can also get the core from the Creative tab and assemble it."
+    }
+  ]
+}

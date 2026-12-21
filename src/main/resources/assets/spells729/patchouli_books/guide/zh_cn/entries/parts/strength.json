@@ -1,0 +1,33 @@
+{
+  "name": "强度部件",
+  "icon": "spells729:spell_module_strength",
+  "category": "spells729:spell_parts",
+  "sortnum": 5,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "强度部件：1级",
+      "item": "spells729:spell_module_strength#1{PartId:\"spells729:strength/level_1\",Schema:1}",
+      "text": "爆炸、药水、暴风雪、障碍、治疗、飞行、漂浮使用：爆炸/暴风雪/障碍放入正左 W 强度槽；药水/治疗/飞行/漂浮放入右下 SE 强度槽。$(br2)爆炸：威力 = 2 × 等级。药水：非瞬时效果最终等级 = 原等级 + 等级 - 1、时间 = 原时间 ×（0.9 + 0.1 × 等级）；瞬时效果最终等级 = 原等级 + 等级。暴风雪/障碍/治疗/飞行/漂浮的具体强度效果见各核心条目。$(br2)1级（默认）：爆炸威力 2；药水非瞬时无变化、瞬时 +1 级。强度是独立的法术部件，既不是品质，也不是法术属性。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "强度部件：2级",
+      "item": "spells729:spell_module_strength#1{PartId:\"spells729:strength/level_2\",Schema:1}",
+      "text": "爆炸威力 = 2 × 2 = 4。$(br)药水：非瞬时等级 +1、时间 ×1.1；瞬时等级 +2。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "强度部件：3级",
+      "item": "spells729:spell_module_strength#1{PartId:\"spells729:strength/level_3\",Schema:1}",
+      "text": "爆炸威力 = 2 × 3 = 6。$(br)药水：非瞬时等级 +2、时间 ×1.2；瞬时等级 +3。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "强度部件：4级",
+      "item": "spells729:spell_module_strength#1{PartId:\"spells729:strength/level_4\",Schema:1}",
+      "text": "爆炸威力 = 2 × 4 = 8。$(br)药水：非瞬时等级 +3、时间 ×1.3；瞬时等级 +4。$(br2)等级越高，爆炸破坏与自伤风险、药水增强幅度越大。强度部件的正式平衡数值仍待定。"
+    }
+  ]
+}

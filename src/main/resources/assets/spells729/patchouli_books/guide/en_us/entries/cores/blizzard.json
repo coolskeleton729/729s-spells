@@ -1,0 +1,20 @@
+{
+  "name": "Spell Core: Blizzard",
+  "icon": "spells729:attack_module_blizzard",
+  "category": "spells729:spell_cores",
+  "sortnum": 4,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Spell Core: Blizzard",
+      "item": "spells729:attack_module_blizzard",
+      "text": "Spell attribute: Ice.$(br)Required parts: Cast Position (N), Strength (W) (2 parts).$(br2)Result: the complete spell Blizzard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Casting effect (current implementation)",
+      "text": "Centered on Cast Position, the area is X x Y x Z = (3+2S) x (3+2S) x (1+2S). It lasts Strength x 5 seconds (5/10/15/20 s) and every 0.5 seconds deals 0.5+0.5xStrength freezing damage (levels 1-4: 1/1.5/2/2.5) to living non-spectator entities other than the caster, while keeping their vanilla frozen ticks set to 140 to slow them.$(br2)This core is in the Spell Table draw pool: Ice environments map to Blizzard. You can also get the core from the Creative tab and assemble it."
+    }
+  ]
+}

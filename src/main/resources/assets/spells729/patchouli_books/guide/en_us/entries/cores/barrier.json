@@ -1,0 +1,20 @@
+{
+  "name": "Spell Core: Barrier",
+  "icon": "spells729:attack_module_barrier",
+  "category": "spells729:spell_cores",
+  "sortnum": 5,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Spell Core: Barrier",
+      "item": "spells729:attack_module_barrier",
+      "text": "Spell attribute: Earth.$(br)Required parts: Cast Position (N), Strength (W) (2 parts).$(br2)Result: the complete spell Barrier."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Casting effect (current implementation)",
+      "text": "Places a 3 wide x 3 high x 1 thick temporary coarse-dirt wall (using vanilla coarse dirt texture) at Cast Position, perpendicular to the caster's facing. It only appears in air blocks and never replaces existing terrain; it lasts Strength x 3 seconds and drops nothing no matter how it is broken.$(br2)This core is in the Spell Table draw pool: Earth environments map to Barrier. You can also get the core from the Creative tab and assemble it."
+    }
+  ]
+}

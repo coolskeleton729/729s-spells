@@ -1,0 +1,6 @@
+{
+  "name": "Assembling Spells",
+  "description": "Combine a core with its parts at the Spell Assembly Table, install the spell on an Apprentice Staff, and cast it.",
+  "icon": "spells729:spell_assembly_table",
+  "sortnum": 1
+}

@@ -1,0 +1,21 @@
+{
+  "name": "发射方向部件",
+  "icon": "spells729:spell_module_launch_direction",
+  "category": "spells729:spell_parts",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "发射方向部件：视线方向",
+      "item": "spells729:spell_module_launch_direction#1{PartId:\"spells729:direction/look_direction\",Schema:1}",
+      "text": "对应正右 E 槽，仅火球与箭使用，决定瞄准方向。$(br2)视线方向（默认）：沿施法者主视角方向发射。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "发射方向部件：最近的实体",
+      "item": "spells729:spell_module_launch_direction#1{PartId:\"spells729:direction/nearest_entity\",Schema:1}",
+      "text": "以施法者为中心 32 格内最近的存活非旁观者实体（不含施法者），从施法位置起点指向其眼部。不做视线遮挡检测；找不到有效实体时回退为视线方向。"
+    }
+  ]
+}

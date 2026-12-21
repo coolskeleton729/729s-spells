@@ -1,0 +1,34 @@
+{
+  "name": "Block Contributions (Current Build)",
+  "icon": "minecraft:magma_block",
+  "category": "spells729:table_usage",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Provisional values",
+      "text": "The values below are the working contribution table implemented in the current 0.1.0 build. They are provisional test values, not final balance, and may change.$(br2)The scan covers a 5x5x3 area around the Spell Table, skips the table itself, and counts every matching block. The Debug Stick HUD is the in-game reference."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Attribute points (1)",
+      "text": "Fire: Magma Block +1, Netherrack +1, Cauldron with lava +2.$(br)Water: Water Cauldron +1, Block of Lapis Lazuli +2.$(br)Ice: Packed Ice +1, Blue Ice +2.$(br)Lightning: Block of Copper +1, Block of Redstone +2."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Attribute points (2)",
+      "text": "Nature: Leaves +1, Bone Block +2.$(br)Physical: Sand +1, Block of Iron +2.$(br)Earth: Deepslate +1, Obsidian +2.$(br)Wind: Spell Table at Y >= 150 gives +10, then +10 for every 30 blocks higher; capped at +30 at Y >= 210. Wind depends only on the table's height, not on blocks."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Quality Influence and Tendency",
+      "text": "Spell Table: Quality Influence:$(br)$(li)Bookshelf +1$(br)$(li)Block of Amethyst +2$(br2)Spell Table: Tendency (default 2):$(br)$(li)Crafting Table +1$(br)$(li)Block of Emerald +2$(br)$(li)Block of Gold -2$(br)$(li)Smithing Table -1"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Current conversion and notes",
+      "text": "Leaves includes all leaf variants; Sand includes all sand variants; only unoxidized Copper Blocks count.$(br2)Current prototype: base quality = 1 + Quality Influence, clamped to 1-10. The three rows use base - 1, base, and base + 1, also clamped to 1-10. They cost 1, 2, and 3 experience levels."
+    }
+  ]
+}

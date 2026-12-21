@@ -1,0 +1,30 @@
+{
+  "name": "Spell Core: Fireball",
+  "icon": "spells729:attack_module_fireball",
+  "category": "spells729:spell_cores",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Spell Core: Fireball",
+      "item": "spells729:attack_module_fireball",
+      "text": "Spell attribute: Fire.$(br)Required parts: Cast Position, Launch Direction, Count, Pattern (4 parts).$(br2)Result: the complete spell Fireball."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Casting effect",
+      "text": "Each launch vector creates one spell fireball (a vanilla Large Fireball subclass): a direct hit deals 6 damage and causes an explosion that sets fire, with fixed explosion power 1. It can break blocks, ignite them, and hurt anyone nearby.$(br2)Each fireball spawns 0.5 blocks forward along its direction to avoid immediate self-collision."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Reading the parameters",
+      "text": "Cast Position sets the origin (default: caster's eyes); Launch Direction sets the aim (default: look direction); Count sets how many projectiles (default: 1); Pattern sets their arrangement (default: Parallel). See the Part Compendium for all options."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Tips",
+      "text": "Fireballs from the same cast cannot hit each other and are not pushed by each other's blasts.$(br2)Fireball values are currently test values and not final balance."
+    }
+  ]
+}

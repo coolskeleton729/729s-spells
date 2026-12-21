@@ -1,0 +1,30 @@
+{
+  "name": "法术核心：火球",
+  "icon": "spells729:attack_module_fireball",
+  "category": "spells729:spell_cores",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "法术核心：火球",
+      "item": "spells729:attack_module_fireball",
+      "text": "法术属性：火。$(br)所需部件：施法位置、发射方向、数量、排布方式（4 件）。$(br2)装配后得到完整法术『火球』。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "施放效果",
+      "text": "每个发射向量生成一颗法术火球（继承原版大火球）：命中造成 6 点直接伤害并爆炸起火，爆炸威力固定为 1，可破坏方块、点燃并误伤。$(br2)每颗火球沿各自方向前移 0.5 格后生成，避免贴脸自撞。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "参数怎么读",
+      "text": "施法位置决定起点（默认施法者眼部）；发射方向决定瞄准（默认视线方向）；数量决定生成几颗（默认 1 个）；排布方式决定如何展开（默认并列）。可选部件见图鉴。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "小提示",
+      "text": "同一次施放的火球彼此不会命中，也不会被对方的爆炸冲击波改变速度或方向。$(br2)火球相关数值目前为测试值，并非最终平衡定案。"
+    }
+  ]
+}

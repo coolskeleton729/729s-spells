@@ -1,0 +1,35 @@
+{
+  "name": "Spell Table: Environment Influences",
+  "icon": "spells729:debug_stick",
+  "category": "spells729:table_usage",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "What are Environment Influences?",
+      "text": "Blocks in a 5x5x3 area around the Spell Table affect the result: 2 blocks horizontally in each direction and 1 block vertically.$(br2)$(italic)Spell Table: Environment Influences$() is the umbrella term for all such effects. Currently it includes three: Attribute Influence, Spell Table: Quality Influence, and Spell Table: Tendency."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Attribute Influence (1)",
+      "text": "There are eight spell attributes: Physical, Water, Fire, Ice, Earth, Nature, Lightning, and Wind. They are used to classify spells at the Spell Table. Spell parts have no spell attribute.$(br2)Blocks add points to attributes. An attribute's points divided by the total points of all attributes give the chance of that attribute being chosen."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Attribute Influence (2)",
+      "text": "Example: Fire 3, Water 2, all other attributes 0.$(br)Total = 3 + 2 = 5.$(br)Fire: 3 / 5 = 60%.$(br)Water: 2 / 5 = 40%.$(br2)All other attributes have 0% chance. If every attribute is 0, the current prototype draws equally from the ten existing spell cores when Tendency is positive, and produces spell parts when Tendency is 0 or less; the final rule is still open."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Quality Influence and Tendency (Overview)",
+      "text": "Spell Table: Quality Influence - higher values make the output better.$(br)Spell Table: Tendency - default 2. Positive values lean toward spell cores; negative values lean toward spell parts.$(br2)For block contributions, the 0 case and whether magnitude affects chances, see the entry 'Spell Table: Tendency in Detail'."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Debug Stick",
+      "item": "spells729:debug_stick",
+      "text": "Hold the Debug Stick in either hand and aim at a Spell Table within 8 blocks. The top-left HUD shows each attribute's points and chance, Quality Influence, Tendency, and a breakdown by source block or height. It only displays information and does not change blocks."
+    }
+  ]
+}

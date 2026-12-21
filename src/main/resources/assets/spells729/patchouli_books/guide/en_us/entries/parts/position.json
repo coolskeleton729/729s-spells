@@ -1,0 +1,27 @@
+{
+  "name": "Cast Position Part",
+  "icon": "spells729:spell_module_launch_position",
+  "category": "spells729:spell_parts",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Cast Position Part: Caster",
+      "item": "spells729:spell_module_launch_position#1{PartId:\"spells729:position/caster\",Schema:1}",
+      "text": "Fits the north (N) slot and decides where a spell starts or lands. Fireball, Arrow, Explosion, Blizzard, Barrier, and Lightning all use it.$(br2)Caster (default): uses the caster's eye position. Other choices fall back here if no target is found."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Cast Position Part: Pointed Block Position",
+      "item": "spells729:spell_module_launch_position#1{PartId:\"spells729:position/pointer_block\",Schema:1}",
+      "text": "Casts a block ray from the caster's eyes along the look direction, up to 32 blocks, and uses the center of the hit block. If nothing is hit or the distance is exceeded, falls back to the caster's eyes."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Cast Position Part: Nearest Entity Position",
+      "item": "spells729:spell_module_launch_position#1{PartId:\"spells729:position/nearest_entity\",Schema:1}",
+      "text": "Uses the eye position of the nearest living, non-spectator entity within 32 blocks of the caster, excluding the caster. If none is found, falls back to the caster's eyes."
+    }
+  ]
+}

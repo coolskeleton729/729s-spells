@@ -1,0 +1,33 @@
+{
+  "name": "Strength Part",
+  "icon": "spells729:spell_module_strength",
+  "category": "spells729:spell_parts",
+  "sortnum": 5,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Strength Part: Level 1",
+      "item": "spells729:spell_module_strength#1{PartId:\"spells729:strength/level_1\",Schema:1}",
+      "text": "Used by Explosion, Potion, Blizzard, Barrier, Heal, Flight, and Levitation: Explosion/Blizzard/Barrier use the west (W) slot; Potion/Heal/Flight/Levitation use the lower-right (SE) slot.$(br2)Explosion: power = 2 x level. Potion: non-instant final level = original level + level - 1, duration = original duration x (0.9 + 0.1 x level); instant final level = original level + level. See each core entry for Blizzard, Barrier, Heal, Flight, and Levitation.$(br2)Level 1 (default): Explosion power 2; Potion leaves non-instant effects unchanged and raises instant effects by 1 level. Strength is a separate spell part: it is neither Quality nor a spell attribute."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Strength Part: Level 2",
+      "item": "spells729:spell_module_strength#1{PartId:\"spells729:strength/level_2\",Schema:1}",
+      "text": "Explosion power = 2 x 2 = 4.$(br)Potion: non-instant +1 level, x1.1 duration; instant +2 levels."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Strength Part: Level 3",
+      "item": "spells729:spell_module_strength#1{PartId:\"spells729:strength/level_3\",Schema:1}",
+      "text": "Explosion power = 2 x 3 = 6.$(br)Potion: non-instant +2 levels, x1.2 duration; instant +3 levels."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Strength Part: Level 4",
+      "item": "spells729:spell_module_strength#1{PartId:\"spells729:strength/level_4\",Schema:1}",
+      "text": "Explosion power = 2 x 4 = 8.$(br)Potion: non-instant +3 levels, x1.3 duration; instant +4 levels.$(br2)Higher levels increase explosion destruction and self-damage risk, and boost potion effects more. Final balance values for Strength are still provisional."
+    }
+  ]
+}

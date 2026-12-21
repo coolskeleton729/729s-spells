@@ -1,0 +1,26 @@
+{
+  "name": "Entity Part",
+  "icon": "spells729:spell_module_entity",
+  "category": "spells729:spell_parts",
+  "sortnum": 6,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Entity Part: Caster",
+      "item": "spells729:spell_module_entity#1{PartId:\"spells729:entity/caster\",Schema:1}",
+      "text": "Fits the north (N) slot opened by Potion, Heal, and Levitation and selects the spell's target.$(br2)Caster (default): the target is the caster."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Entity Part: Nearest Entity to Caster",
+      "item": "spells729:spell_module_entity#1{PartId:\"spells729:entity/nearest_entity\",Schema:1}",
+      "text": "The nearest living, non-spectator entity within 32 blocks of the caster, excluding the caster, with no line-of-sight check.$(br2)If no valid target is found, the spell does not apply and shows 'No valid target'."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Obtaining and attributes",
+      "text": "Entity parts are regular spell parts and appear in the Spell Table draw pool. There are currently two variants, Caster and Nearest Entity to Caster, sharing one icon.$(br2)As a spell part, it has no spell attribute."
+    }
+  ]
+}

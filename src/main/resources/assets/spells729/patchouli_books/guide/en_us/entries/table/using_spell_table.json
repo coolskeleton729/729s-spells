@@ -1,0 +1,30 @@
+{
+  "name": "The Spell Table: One Draw",
+  "icon": "spells729:spell_table",
+  "category": "spells729:table_usage",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Spell Table",
+      "item": "spells729:spell_table",
+      "text": "Right-click to open the Spell Table. Insert a Blank Template, choose one of three offers, and receive one finished core or spell part."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "How to draw",
+      "text": "Place a Blank Template in the only slot on the left. Three offer rows appear on the right, each showing an icon, name, quality, and required experience level.$(br2)Left-click a row to consume the template and the listed experience levels. The result enters the left slot; click it to take it out."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Three offers",
+      "text": "The three rows increase in quality and cost 1, 2, and 3 experience levels respectively. Rows you cannot afford are dimmed and cannot be selected; in Creative mode all three are available and no experience is deducted.$(br2)Offers are generated when the template is inserted. To reroll, take the template back and insert it again."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Taking things back",
+      "text": "Taking the template back before choosing consumes nothing. After choosing, the result stays in the slot until taken. Closing the screen keeps it safe; breaking the table drops the contents.$(br2)Each draw yields exactly one core or part and consumes one Blank Template."
+    }
+  ]
+}

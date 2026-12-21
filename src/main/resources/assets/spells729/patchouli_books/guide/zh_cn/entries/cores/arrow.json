@@ -1,0 +1,30 @@
+{
+  "name": "法术核心：箭",
+  "icon": "spells729:attack_module_arrow",
+  "category": "spells729:spell_cores",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "法术核心：箭",
+      "item": "spells729:attack_module_arrow",
+      "text": "法术属性：物理。$(br)所需部件：施法位置、发射方向、数量、排布方式、初速（5 件）。$(br2)装配后得到完整法术『箭』。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "施放效果",
+      "text": "每个发射向量生成一支法术箭（继承原版箭）：基础伤害 2 点，无暴击、附魔、爆炸或燃烧；命中方块后插入，约 4 秒后消失。$(br2)初速由初速部件决定，散射精度为 0。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "初速与齐射",
+      "text": "一级速度约 1.9 格/tick，相当于火球稳态巡航速度；二级速度约 3.8 格/tick。$(br2)与数量 3、5、7、9 个和不同排布组合，可形成连发、扇形或多方向箭雨。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "小提示",
+      "text": "同次施放的箭矢之间不会互相命中。箭没有爆炸和燃烧，更适合精准点射或多发压制。$(br2)数值与效果为当前版本测试值，后续可能调整。"
+    }
+  ]
+}

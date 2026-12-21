@@ -1,0 +1,20 @@
+{
+  "name": "法术核心：闪电",
+  "icon": "spells729:attack_module_lightning",
+  "category": "spells729:spell_cores",
+  "sortnum": 7,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "法术核心：闪电",
+      "item": "spells729:attack_module_lightning",
+      "text": "法术属性：电。$(br)所需部件：施法位置（N）（1 件）。$(br2)装配后得到完整法术『闪电』。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "施放效果（当前实现）",
+      "text": "在施法位置部件解析出的坐标召唤一次原版闪电，伤害、点燃与转化等行为沿用原版闪电。$(br2)该核心已进入法术台抽取池：电属性环境对应闪电；也可在创造模式页签取得核心后装配。"
+    }
+  ]
+}

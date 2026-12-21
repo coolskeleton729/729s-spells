@@ -1,0 +1,33 @@
+{
+  "name": "排布部件",
+  "icon": "spells729:spell_module_arrangement",
+  "category": "spells729:spell_parts",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "排布部件：并列",
+      "item": "spells729:spell_module_arrangement#1{PartId:\"spells729:arrangement/parallel\",Schema:1}",
+      "text": "对应正左 W 槽，仅火球与箭使用。$(br2)并列（默认）：所有发射方向相同，在垂直于瞄准方向的水平轴上以 1.25 格间距居中排开。数量为 1 时沿完整瞄准方向发射 1 个。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "排布部件：扇形",
+      "item": "spells729:spell_module_arrangement#1{PartId:\"spells729:arrangement/fan\",Schema:1}",
+      "text": "方向绕世界竖直轴均匀展开，相邻间隔 15°，并围绕瞄准方向对称；瞄准方向接近正上或正下时改绕 X 轴展开。数量为 1 时沿瞄准方向发射 1 个。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "排布部件：环形",
+      "item": "spells729:spell_module_arrangement#1{PartId:\"spells729:arrangement/ring\",Schema:1}",
+      "text": "所有发射物位于同一水平面，以施法位置起点为圆心，相邻方向间隔 360°/N；第 1 发沿方向部件的水平投影（忽略俯仰）。数量为 1 时也沿水平基准方向发射 1 个。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "排布部件：圆圈",
+      "item": "spells729:spell_module_arrangement#1{PartId:\"spells729:arrangement/circle\",Schema:1}",
+      "text": "共 N 个发射物：1 个沿瞄准方向居中直射，其余 N-1 个绕瞄准轴等角分布，并相对瞄准轴倾斜 12°。$(br2)数量为 1 时只有中心 1 个；数量为 2 时是中心 1 个加周围 1 个。"
+    }
+  ]
+}

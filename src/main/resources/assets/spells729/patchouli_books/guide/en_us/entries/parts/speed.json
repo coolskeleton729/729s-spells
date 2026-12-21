@@ -1,0 +1,21 @@
+{
+  "name": "Initial Speed Part",
+  "icon": "spells729:spell_module_initial_velocity",
+  "category": "spells729:spell_parts",
+  "sortnum": 4,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Initial Speed Part: Level 1 Speed",
+      "item": "spells729:spell_module_initial_velocity#1{PartId:\"spells729:speed/level_one\",Schema:1}",
+      "text": "Used only by Arrow, in the upper-right (NE) slot opened by Spell Core: Arrow.$(br2)Level 1 Speed (default): arrow speed is about 1.9 blocks/tick, equal to a fireball's steady cruise speed."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Initial Speed Part: Level 2 Speed",
+      "item": "spells729:spell_module_initial_velocity#1{PartId:\"spells729:speed/level_two\",Schema:1}",
+      "text": "Arrow speed is about 3.8 blocks/tick, twice Level 1.$(br2)Higher speed makes arrows travel faster in the same direction. Only Arrow uses Initial Speed."
+    }
+  ]
+}

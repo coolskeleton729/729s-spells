@@ -1,0 +1,21 @@
+{
+  "name": "Launch Direction Part",
+  "icon": "spells729:spell_module_launch_direction",
+  "category": "spells729:spell_parts",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Launch Direction Part: Look Direction",
+      "item": "spells729:spell_module_launch_direction#1{PartId:\"spells729:direction/look_direction\",Schema:1}",
+      "text": "Fits the east (E) slot. Used only by Fireball and Arrow; sets the aim.$(br2)Look Direction (default): launches along the caster's look direction."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Launch Direction Part: Nearest Entity",
+      "item": "spells729:spell_module_launch_direction#1{PartId:\"spells729:direction/nearest_entity\",Schema:1}",
+      "text": "Targets the nearest living, non-spectator entity within 32 blocks of the caster (excluding the caster) and aims from the cast position origin toward its eyes. There is no line-of-sight check; if no valid entity is found, falls back to the look direction."
+    }
+  ]
+}

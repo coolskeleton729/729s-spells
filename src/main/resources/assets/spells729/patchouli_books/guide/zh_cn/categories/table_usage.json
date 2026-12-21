@@ -1,0 +1,6 @@
+{
+  "name": "法术台的使用",
+  "description": "从空白模板抽取法术核心与法术部件，并读懂法术台-环境影响。",
+  "icon": "spells729:spell_table",
+  "sortnum": 0
+}
